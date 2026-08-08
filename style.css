@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.bg{
+    background-image: url(image/spider.jpg);
+    width: 1527px;
+    height:710px;
+}
+.logo{
+    text-align: left;
+    width: 160px;
+    margin-top: 20px;
+    float: left;
+}
+ul.navbar.nav{
+        justify-content: flex-end !important;
+}
+.sm{
+    
+    padding: 20px;
+    text-decoration: none !important;
+}
+a {
+    text-decoration: none !important;
+    color: #fff !important; 
+}
+.cardholder{
+    padding: 10px;
+    margin: 10px;
+
+}
+.How-It-Works{
+    background-color: black;
+    width: 1527px;
+    height:710px;
+}
+.card1{
+    margin-top: 60px;
+}
+button.btn.btn-primary{
+    border-radius: 50px !important;
+}
+.card-img-top{
+    border-radius: 5px !important;
+}
+.content{
+    margin-top: 60px;
+}
+
+
