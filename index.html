@@ -3,916 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Print My Love - Cherished Memories, Printed with Love</title>
-     <link rel="icon" type="x-icon" href="https://canva.link/mct6wfhotqgzzka">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            color: #191919;
-            line-height: 1.6;
-            background: #fff8f6;
-        }
-
-        /* Header Styles */
-        header {
-            background: #fff8f6;
-            border-bottom: 1px solid #f5efe6;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            box-shadow: 0 1px 1px rgba(0,0,0,0.05);
-        }
-
-        .header-container {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 16px 24px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .logo-link {
-            height: 98px;
-            width: 180px;
-        }
-
-        .logo-link img {
-            height: 100%;
-            width: 99.99%;
-            object-fit: contain;
-        }
-
-        .nav-desktop {
-            display: flex;
-            gap: 40px;
-            align-items: center;
-            flex: 1;
-            margin-left: 40px;
-        }
-
-        .nav-link {
-            text-decoration: none;
-            color: #615e57;
-            font-weight: 600;
-            font-size: 12px;
-            letter-spacing: 1.2px;
-            text-transform: uppercase;
-            transition: color 0.3s ease;
-        }
-
-        .nav-link.active {
-            color: #f55f1e;
-            border-bottom: 2px solid #f55f1e;
-            padding-bottom: 6px;
-        }
-
-        .nav-link:hover {
-            color: #f55f1e;
-        }
-
-        .header-actions {
-            display: flex;
-            gap: 18px;
-            align-items: center;
-        }
-
-        .action-btn {
-            background: none;
-            border: none;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 34px;
-            height: 46px;
-            position: relative;
-        }
-
-        .action-btn img {
-            width: 20px;
-            height: 18px;
-        }
-
-        .cart-badge {
-            position: absolute;
-            top: 4px;
-            right: 4px;
-            width: 8px;
-            height: 8px;
-            background: #f55f1e;
-            border-radius: 50%;
-        }
-
-        /* Hero Section */
-        .hero {
-            background: #faf7f2;
-            min-height: 640px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            overflow: hidden;
-            padding: 154px 24px;
-        }
-
-        .hero-background {
-            position: absolute;
-            inset: 0;
-            overflow: hidden;
-        }
-
-        .hero-background img {
-            width: 100%;
-            height: 108.98%;
-            object-fit: cover;
-            position: absolute;
-            top: -4.49%;
-        }
-
-        .hero-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(90deg, rgba(250,247,242,0.9) 0%, rgba(250,247,242,0.7) 50%, rgba(250,247,242,0) 100%);
-            z-index: 1;
-        }
-
-        .hero-container {
-            max-width: 1280px;
-            width: 100%;
-            display: grid;
-            grid-template-columns: repeat(12, minmax(0, 1fr));
-            gap: 24px;
-            position: relative;
-            z-index: 2;
-        }
-
-        .hero-content {
-            grid-column: span 6;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            gap: 24px;
-        }
-
-        .hero-label {
-            color: #f55f1e;
-            font-weight: 600;
-            font-size: 12px;
-            letter-spacing: 1.2px;
-            text-transform: uppercase;
-            margin-bottom: 16px;
-        }
-
-        .hero-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 48px;
-            font-weight: 600;
-            line-height: 1.1;
-            margin-bottom: 16px;
-        }
-
-        .hero-title-italic {
-            font-style: italic;
-            color: #a53600;
-        }
-
-        .hero-description {
-            color: #615e57;
-            font-size: 18px;
-            line-height: 1.6;
-            max-width: 448px;
-            margin-bottom: 24px;
-        }
-
-        .button-group {
-            display: flex;
-            gap: 16px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 16px 40px;
-            border-radius: 9999px;
-            font-weight: 600;
-            font-size: 14px;
-            letter-spacing: 0.7px;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            transition: all 0.3s ease;
-            border: none;
-            white-space: nowrap;
-        }
-
-        .btn-primary {
-            background: #f55f1e;
-            color: white;
-            box-shadow: 0 1px 1px rgba(0,0,0,0.05);
-        }
-
-        .btn-primary:hover {
-            background: #e04d0a;
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: #191919;
-            border: 2px solid #191919;
-        }
-
-        .btn-secondary:hover {
-            background: #f5f5f5;
-        }
-
-        /* Featured Categories Section */
-        .categories {
-            background: #fff8f6;
-            padding: 80px 24px;
-        }
-
-        .categories-container {
-            max-width: 1280px;
-            margin: 0 auto;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .section-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 32px;
-            font-weight: 500;
-            margin-bottom: 8px;
-        }
-
-        .section-subtitle {
-            color: #615e57;
-            font-size: 16px;
-        }
-
-        .grid-categories {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 24px;
-            margin-bottom: 40px;
-        }
-
-        @media (min-width: 1024px) {
-            .grid-categories {
-                grid-template-columns: repeat(4, 1fr);
-                grid-auto-rows: 300px;
-            }
-        }
-
-        .category-card {
-            background-size: cover;
-            background-position: center;
-            border-radius: 12px;
-            overflow: hidden;
-            position: relative;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
-            cursor: pointer;
-            transition: transform 0.3s ease;
-            display: flex;
-            align-items: flex-end;
-            min-height: 250px;
-        }
-
-        .category-card:hover {
-            transform: translateY(-4px);
-        }
-
-        .category-card.large {
-            grid-column: span 2;
-            grid-row: span 2;
-        }
-
-        .category-card.wide {
-            grid-column: span 2;
-        }
-
-        .category-overlay {
-            position: absolute;
-            inset: 0;
-            background: rgba(0,0,0,0.1);
-        }
-
-        .category-large-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(180deg, rgba(25,25,25,0.8) 0%, rgba(25,25,25,0) 100%);
-        }
-
-        .category-content {
-            position: relative;
-            z-index: 2;
-            padding: 24px;
-            color: white;
-        }
-
-        .category-content.light {
-            background: rgba(255,248,246,0.8);
-            color: #191919;
-            border-radius: 8px;
-            backdrop-filter: blur(6px);
-            padding: 16px;
-        }
-
-        .category-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 24px;
-            font-weight: 500;
-            margin-bottom: 4px;
-        }
-
-        .category-subtitle {
-            font-size: 14px;
-            opacity: 0.9;
-        }
-
-        .category-action {
-            display: flex;
-            align-items: center;
-            gap: 4px;
-            color: #f55f1e;
-            font-weight: 600;
-            font-size: 14px;
-            margin-top: 8px;
-            text-decoration: none;
-        }
-
-        /* Form Section (in modal or dedicated area) */
-        .form-container {
-            position: fixed;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            background: white;
-            border-radius: 12px;
-            padding: 40px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
-            z-index: 1000;
-            max-width: 500px;
-            width: 90%;
-            display: none;
-            max-height: 90vh;
-            overflow-y: auto;
-        }
-
-        .form-container.active {
-            display: block;
-        }
-
-        .form-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(0,0,0,0.5);
-            z-index: 999;
-            display: none;
-        }
-
-        .form-overlay.active {
-            display: block;
-        }
-
-        .form-close {
-            position: absolute;
-            top: 16px;
-            right: 16px;
-            background: none;
-            border: none;
-            font-size: 24px;
-            cursor: pointer;
-            color: #615e57;
-        }
-
-        .form-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 28px;
-            font-weight: 600;
-            margin-bottom: 8px;
-            color: #191919;
-        }
-
-        .form-subtitle {
-            color: #615e57;
-            font-size: 14px;
-            margin-bottom: 24px;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-label {
-            display: block;
-            font-weight: 600;
-            font-size: 14px;
-            margin-bottom: 8px;
-            color: #191919;
-        }
-
-        .form-input {
-            width: 100%;
-            padding: 12px 16px;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            font-size: 14px;
-            font-family: 'Lato', sans-serif;
-            transition: border-color 0.3s ease;
-        }
-
-        .form-input:focus {
-            outline: none;
-            border-color: #f55f1e;
-            box-shadow: 0 0 0 3px rgba(245,95,30,0.1);
-        }
-
-        .form-button {
-            width: 100%;
-            padding: 16px;
-            background: #f55f1e;
-            color: white;
-            border: none;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 16px;
-            cursor: pointer;
-            transition: background 0.3s ease;
-            margin-top: 16px;
-        }
-
-        .form-button:hover {
-            background: #e04d0a;
-        }
-
-        .form-button:disabled {
-            background: #ccc;
-            cursor: not-allowed;
-        }
-
-        .form-message {
-            padding: 12px 16px;
-            border-radius: 8px;
-            margin-bottom: 16px;
-            font-size: 14px;
-            display: none;
-        }
-
-        .form-message.success {
-            background: #e8f5e9;
-            color: #2e7d32;
-            border: 1px solid #c8e6c9;
-            display: block;
-        }
-
-        .form-message.error {
-            background: #ffebee;
-            color: #c62828;
-            border: 1px solid #ffcdd2;
-            display: block;
-        }
-
-        /* Footer */
-        footer {
-            background: #faf7f2;
-            border-top: 1px solid #f5efe6;
-            padding: 80px 24px;
-        }
-
-        .footer-container {
-            max-width: 1280px;
-            margin: 0 auto;
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 24px;
-            margin-bottom: 40px;
-        }
-
-        .footer-column {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-        }
-
-        .footer-logo {
-            height: 80px;
-            width: 150px;
-            opacity: 0.8;
-        }
-
-        .footer-logo img {
-            height: 100%;
-            width: 99.99%;
-            object-fit: contain;
-        }
-
-        .footer-description {
-            color: #615e57;
-            font-size: 14px;
-            line-height: 1.6;
-        }
-
-        .footer-socials {
-            display: flex;
-            gap: 16px;
-        }
-
-        .social-link {
-            width: 20px;
-            height: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .social-link img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-        }
-
-        .footer-heading {
-            font-weight: 600;
-            font-size: 12px;
-            letter-spacing: 1.2px;
-            text-transform: uppercase;
-            color: #191919;
-        }
-
-        .footer-list {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .footer-link {
-            color: #615e57;
-            text-decoration: none;
-            font-size: 14px;
-            transition: color 0.3s ease;
-        }
-
-        .footer-link:hover {
-            color: #f55f1e;
-        }
-
-        .footer-divider {
-            border-top: 1px solid #f5efe6;
-            padding-top: 17px;
-            margin-top: 16px;
-            text-align: center;
-            color: #5d5c5b;
-            font-size: 14px;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .hero-content {
-                grid-column: span 12;
-            }
-
-            .hero {
-                padding: 60px 24px;
-                min-height: auto;
-            }
-
-            .hero-title {
-                font-size: 32px;
-            }
-
-            .hero-description {
-                font-size: 16px;
-            }
-
-            .button-group {
-                flex-direction: column;
-            }
-
-            .btn {
-                width: 100%;
-            }
-
-            .nav-desktop {
-                display: none;
-            }
-
-            .category-card.large {
-                grid-column: span 1;
-                grid-row: span 1;
-            }
-
-            .category-card.wide {
-                grid-column: span 1;
-            }
-
-            .footer-content {
-                grid-template-columns: 1fr;
-            }
-
-            .form-container {
-                width: 95%;
-                padding: 30px 20px;
-            }
-        }
-    </style>
-</head>
-<body>
-    <!-- Header -->
-    <header>
-        <div class="header-container">
-            <div class="logo-link">
-                <img src="https://www.figma.com/api/mcp/asset/8ce79e4b-ddd2-40a7-a75c-551b0955fdbc.png" alt="Print My Love">
-            </div>
-            <nav class="nav-desktop">
-                <a href="#shop" class="nav-link active">Shop All</a>
-                <a href="#gifts" class="nav-link">Personalized Gifts</a>
-                <a href="#arrivals" class="nav-link">New Arrivals</a>
-                <a href="#occasions" class="nav-link">Occasions</a>
-                <a href="#bestsellers" class="nav-link">Best Sellers</a>
-                <a href="#track" class="nav-link">Track Order</a>
+        <title></title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style1.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </head>
+    <body>
+        <div class="bg">    
+            <div class="container"><img src="image/logo2.png" href="logo" class="logo">
+            <nav>
+            <ul class="navbar nav">
+                <li class="active sm"><a href="index.html">Home</a></li>
+                <li class="sm"><a href="#">About</a></li>
+                <li class="sm"><a href="#">Cast</a></li>
+                <li class="sm"><a href="How It Works.html">How It Works</a></li>
+                <li class="sm"><a href="#">Blog</a></li>
+                <li><a href="#"></i></a></li>
+            </ul>
             </nav>
-            <div class="header-actions">
-                <button class="action-btn" aria-label="Search">
-                    <img src="https://www.figma.com/api/mcp/asset/c7364a54-aef6-47b3-97f4-c68f0eeee56a.svg" alt="">
-                </button>
-                <button class="action-btn" aria-label="Account">
-                    <img src="https://www.figma.com/api/mcp/asset/c75d1379-d233-4437-867f-12ab981cc172.svg" alt="">
-                </button>
-                <button class="action-btn" aria-label="Cart">
-                    <img src="https://www.figma.com/api/mcp/asset/41385cde-bf65-4aa4-87e7-9abaeb9fc512.svg" alt="">
-                    <div class="cart-badge"></div>
-                </button>
             </div>
         </div>
-    </header>
+        
+    <section class="cardholder py-5">
+    <div class="container">
+        <div class="row g-4">
 
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <div class="hero-background">
-            <img src="https://www.figma.com/api/mcp/asset/2220f8d2-b6e6-49b0-9096-b247fa4b24d2.png" alt="">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="image/brand.jpeg" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">John Doe</h4>
+                        <p class="card-text">
+                            Some example text some example text.
+                        </p>
+                        <a href="#" class="btn btn-primary">See Profile</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="image/forfromhome.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">Spider-Man</h4>
+                        <p class="card-text">
+                            Some example text some example text.
+                        </p>
+                        <a href="#" class="btn btn-primary">See Profile</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="image/homecomeing.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">Homecoming</h4>
+                        <p class="card-text">
+                            Some example text some example text.
+                        </p>
+                        <a href="#" class="btn btn-primary">See Profile</a>
+                    </div>
+                </div>
+            </div>
+
         </div>
-        <div class="hero-overlay"></div>
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-label">The Perfect Present</div>
-                <h1 class="hero-title">
-                    Cherished Memories,
-                    <span class="hero-title-italic">Printed with Love</span>
-                </h1>
-                <p class="hero-description">
-                    Turn your favorite moments into meaningful keepsakes. Discover our collection of premium personalized gifts for every occasion.
-                </p>
-                <div class="button-group">
-                    <button class="btn btn-primary" onclick="openForm()">Shop Now</button>
-                    <button class="btn btn-secondary" onclick="scrollToCategories()">Explore New Arrivals</button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Categories -->
-    <section class="categories" id="categories">
-        <div class="categories-container">
-            <div class="section-header">
-                <h2 class="section-title">Shop by Category</h2>
-                <p class="section-subtitle">Find the perfect personalized item for your loved ones.</p>
-            </div>
-
-            <div class="grid-categories">
-                <!-- Large Feature Card -->
-                <div class="category-card large" style="background-image: url('https://www.figma.com/api/mcp/asset/9249b783-8087-4fbc-ab33-28acc153674b.png');">
-                    <div class="category-large-overlay"></div>
-                    <div class="category-content">
-                        <h3 class="category-title">Photo Frames</h3>
-                        <p class="category-subtitle">Capture the moment</p>
-                    </div>
-                </div>
-
-                <!-- Standard Box 1 -->
-                <div class="category-card" style="background-image: url('https://www.figma.com/api/mcp/asset/e3a25a97-3ee5-41ee-89cd-7b48e89a7465.png');">
-                    <div class="category-overlay"></div>
-                    <div class="category-content light">
-                        <h3 class="category-title">Custom Mugs</h3>
-                    </div>
-                </div>
-
-                <!-- Standard Box 2 -->
-                <div class="category-card" style="background-image: url('https://www.figma.com/api/mcp/asset/c823ba6b-0ecf-45ca-bf3e-78324beeeec3.png');">
-                    <div class="category-overlay"></div>
-                    <div class="category-content light">
-                        <h3 class="category-title">T-Shirts</h3>
-                    </div>
-                </div>
-
-                <!-- Wide Box -->
-                <div class="category-card wide" style="background-image: url('https://www.figma.com/api/mcp/asset/a9146501-ace7-4ef2-931d-30e797a9e32a.png');">
-                    <div class="category-large-overlay"></div>
-                    <div class="category-content">
-                        <h3 class="category-title">Curated Gift Boxes</h3>
-                        <p class="category-subtitle">Thoughtfully assembled collections for special occasions.</p>
-                        <a href="#" class="category-action">Shop Sets →</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-container">
-            <div class="footer-content">
-                <!-- Company Info -->
-                <div class="footer-column">
-                    <div class="footer-logo">
-                        <img src="https://www.figma.com/api/mcp/asset/b109777c-6151-43f8-a2c3-c9ab940fd67c.png" alt="Print My Love">
-                    </div>
-                    <p class="footer-description">
-                        Cherished Memories, Printed with Love. We specialize in turning your beautiful moments into tangible, premium keepsakes that last a lifetime.
-                    </p>
-                    <div class="footer-socials">
-                        <a href="#" class="social-link">
-                            <img src="https://www.figma.com/api/mcp/asset/6ef15118-265c-4e2e-8d68-81ad9b689aac.svg" alt="Instagram">
-                        </a>
-                        <a href="#" class="social-link">
-                            <img src="https://www.figma.com/api/mcp/asset/e60be01f-c42c-41ce-b9d0-d64d61324bd9.svg" alt="Facebook">
-                        </a>
-                        <a href="#" class="social-link">
-                            <img src="https://www.figma.com/api/mcp/asset/d50a3359-1bc0-4fd3-83c9-a01a0e0648f8.svg" alt="Pinterest">
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Shop Links -->
-                <div class="footer-column">
-                    <h4 class="footer-heading">Shop</h4>
-                    <div class="footer-list">
-                        <a href="#" class="footer-link">New Arrivals</a>
-                        <a href="#" class="footer-link">Best Sellers</a>
-                        <a href="#" class="footer-link">Photo Frames</a>
-                        <a href="#" class="footer-link">Custom Mugs</a>
-                        <a href="#" class="footer-link">Gift Boxes</a>
-                    </div>
-                </div>
-
-                <!-- Support Links -->
-                <div class="footer-column">
-                    <h4 class="footer-heading">Support</h4>
-                    <div class="footer-list">
-                        <a href="#" class="footer-link">Contact Us</a>
-                        <a href="#" class="footer-link">Shipping Info</a>
-                        <a href="#" class="footer-link">Returns & Exchanges</a>
-                        <a href="#" class="footer-link">Track Order</a>
-                        <a href="#" class="footer-link">FAQ</a>
-                    </div>
-                </div>
-
-                <!-- Legal Links -->
-                <div class="footer-column">
-                    <h4 class="footer-heading">Legal</h4>
-                    <div class="footer-list">
-                        <a href="#" class="footer-link">Privacy Policy</a>
-                        <a href="#" class="footer-link">Terms of Service</a>
-                        <a href="#" class="footer-link">About Our Craft</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer-divider">
-                © 2024 PRINT MY LOVE. Cherished Memories, Printed with Love.
-            </div>
-        </div>
-    </footer>
-
-    <!-- Form Modal -->
-    <div class="form-overlay" id="formOverlay" onclick="closeForm()"></div>
-    <div class="form-container" id="formContainer">
-        <button class="form-close" onclick="closeForm()">✕</button>
-        <h2 class="form-title">Get in Touch</h2>
-        <p class="form-subtitle">We'd love to hear from you about your special project.</p>
-
-        <div id="formMessage" class="form-message"></div>
-
-        <form id="contactForm" onsubmit="submitForm(event)">
-            <div class="form-group">
-                <label class="form-label">Name</label>
-                <input type="text" class="form-input" id="name" name="name" placeholder="Your name" required>
-            </div>
-
-            <div class="form-group">
-                <label class="form-label">Email</label>
-                <input type="email" class="form-input" id="email" name="email" placeholder="your@email.com" required>
-            </div>
-
-            <div class="form-group">
-                <label class="form-label">Phone</label>
-                <input type="tel" class="form-input" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
-            </div>
-
-            <button type="submit" class="form-button" id="submitBtn">Send Message</button>
-        </form>
     </div>
+</section>
 
-    <script>
-        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzfQm37ndF-WJVC_iOnZmAKT4TYSd8O_iikTIeFLYdw6Xblv3Toc-vBOgesBrh3wJTHJA/exec';
+        <footer>
+            <div class="container text-center py-5">
+                <a href="#" class="btn btn-primary">Service</a><br><br>
+                <h1>Moving Solutions for Every Need</h1>
+                <p>Whether you are moving across town or across the country, we have the expertise and 
+                    equipment to get you there safely.</p>
+            </div>
+            <section class="icons">
+                    <div class="container">
+                        <div class="row g-5">
+                            <div class="col-md-4">
+                                <div class="bg-dark text-white p-4 rounded">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-slash-fill" viewBox="0 0 16 16">
+  <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L8 2.207l6.646 6.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293z"/>
+  <path d="m8 3.293 4.712 4.712A4.5 4.5 0 0 0 8.758 15H3.5A1.5 1.5 0 0 1 2 13.5V9.293z"/>
+  <path d="M13.879 10.414a2.5 2.5 0 0 0-3.465 3.465zm.707.707-3.465 3.465a2.501 2.501 0 0 0 3.465-3.465m-4.56-1.096a3.5 3.5 0 1 1 4.949 4.95 3.5 3.5 0 0 1-4.95-4.95Z"/>
+</svg>
+                                <h4>Local Moving</h4>
+                                <p>Same-city moves with careful handling of all your belongings. Our trained crews ensure everything arrives safely at your new home.</p>
+                            </div>
+                            </div>
+                             <div class="col-md-4">
+                                <div class="bg-dark text-white p-4 rounded">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-map-fill" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M16 .5a.5.5 0 0 0-.598-.49L10.5.99 5.598.01a.5.5 0 0 0-.196 0l-5 1A.5.5 0 0 0 0 1.5v14a.5.5 0 0 0 .598.49l4.902-.98 4.902.98a.5.5 0 0 0 .196 0l5-1A.5.5 0 0 0 16 14.5zM5 14.09V1.11l.5-.1.5.1v12.98l-.402-.08a.5.5 0 0 0-.196 0zm5 .8V1.91l.402.08a.5.5 0 0 0 .196 0L11 1.91v12.98l-.5.1z"/>
+</svg>
+                                <h4>Local Moving</h4>
+                                <p>Same-city moves with careful handling of all your belongings. Our trained crews ensure everything arrives safely at your new home.</p>
+                            </div>
+                            </div>
+                             <div class="col-md-4">
+                                <div class="bg-dark text-white p-4 rounded">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-buildings" viewBox="0 0 16 16">
+  <path d="M14.763.075A.5.5 0 0 1 15 .5v15a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5V14h-1v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V10a.5.5 0 0 1 .342-.474L6 7.64V4.5a.5.5 0 0 1 .276-.447l8-4a.5.5 0 0 1 .487.022M6 8.694 1 10.36V15h5zM7 15h2v-1.5a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 .5.5V15h2V1.309l-7 3.5z"/>
+  <path d="M2 11h1v1H2zm2 0h1v1H4zm-2 2h1v1H2zm2 0h1v1H4zm4-4h1v1H8zm2 0h1v1h-1zm-2 2h1v1H8zm2 0h1v1h-1zm2-2h1v1h-1zm0 2h1v1h-1zM8 7h1v1H8zm2 0h1v1h-1zm2 0h1v1h-1zM8 5h1v1H8zm2 0h1v1h-1zm2 0h1v1h-1zm0-2h1v1h-1z"/>
+</svg>
+                                <h4>Local Moving</h4>
+                                <p>Same-city moves with careful handling of all your belongings. Our trained crews ensure everything arrives safely at your new home.</p>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+            </section>
+            
 
-        function openForm() {
-            document.getElementById('formOverlay').classList.add('active');
-            document.getElementById('formContainer').classList.add('active');
-        }
-
-        function closeForm() {
-            document.getElementById('formOverlay').classList.remove('active');
-            document.getElementById('formContainer').classList.remove('active');
-            resetForm();
-        }
-
-        function scrollToCategories() {
-            document.getElementById('categories').scrollIntoView({ behavior: 'smooth' });
-        }
-
-        function resetForm() {
-            document.getElementById('contactForm').reset();
-            document.getElementById('formMessage').className = 'form-message';
-            document.getElementById('formMessage').textContent = '';
-        }
-
-        function showMessage(text, type) {
-            const messageEl = document.getElementById('formMessage');
-            messageEl.textContent = text;
-            messageEl.className = `form-message ${type}`;
-        }
-
-        function showSuccess() {
-            showMessage('✓ Thank you! Your message has been sent successfully.', 'success');
-            document.getElementById('contactForm').reset();
-            setTimeout(() => {
-                closeForm();
-            }, 2000);
-        }
-
-        function showError() {
-            showMessage('✗ There was an issue sending your message. Please try again.', 'error');
-        }
-
-        function submitForm(event) {
-            event.preventDefault();
-
-            const name = document.getElementById('name').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const phone = document.getElementById('phone').value.trim();
-
-            if (!name || !email || !phone) {
-                showMessage('✗ Please fill in all fields.', 'error');
-                return;
-            }
-
-            const submitBtn = document.getElementById('submitBtn');
-            submitBtn.disabled = true;
-            submitBtn.textContent = 'Sending...';
-
-            const url = SCRIPT_URL + '?' + new URLSearchParams({ name, email, phone });
-
-            fetch(url, {
-                method: 'GET',
-                mode: 'no-cors'
-            })
-            .then(() => showSuccess())
-            .catch(() => {
-                showError();
-                submitBtn.disabled = false;
-                submitBtn.textContent = 'Send Message';
-            });
-        }
-
-        // Close form when clicking overlay
-        document.getElementById('formOverlay').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeForm();
-            }
-        });
-
-        // Close form on Escape key
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && document.getElementById('formContainer').classList.contains('active')) {
-                closeForm();
-            }
-        });
-    </script>
-</body>
+        </footer>
+    </body>
 </html>
